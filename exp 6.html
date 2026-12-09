@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEasy</title>
+  <link rel="stylesheet" href="exp%206.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>ShopEasy</h1>
+    </header>
+
+    <div class="product">
+      <svg class="product-img" viewBox="0 0 160 170" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="10,5 150,5 160,25 140,40 130,35 130,170 30,170 30,35 20,40 0,25" fill="#4a4a4a"/>
+      </svg>
+
+      <h2>Classic Cotton T-Shirt</h2>
+      <p>Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+      <div class="price">₹799 <span class="old">₹1,499</span></div>
+      <button class="btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+  </div>
+
+  <script>
+    function addToCart() {
+      alert("Classic Cotton T-Shirt added to cart!");
+    }
+  </script>
+</body>
+</html>
