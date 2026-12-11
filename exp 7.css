@@ -1,0 +1,41 @@
+.container {
+  border: 1px solid black;
+  padding: 5px;
+}
+
+/* block */
+.header {
+  display: block;
+  background-color: lightgray;
+  text-align: center;
+  padding: 8px;
+}
+
+/* inline */
+.red {
+  display: inline;
+  color: red;
+}
+
+/* float */
+.menu1 a {
+  float: left;
+  background-color: lightblue;
+  padding: 5px;
+  margin: 5px;
+  text-decoration: none;
+}
+
+/* clear */
+.clear {
+  clear: both;
+}
+
+/* inline-block */
+.menu2 a {
+  display: inline-block;
+  background-color: lightgreen;
+  padding: 5px;
+  margin: 5px;
+  text-decoration: none;
+}
