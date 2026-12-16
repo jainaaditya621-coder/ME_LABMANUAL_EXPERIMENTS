@@ -1,0 +1,48 @@
+body {
+    background-color: white;
+    font-family: Times New Roman;
+}
+
+/* flex container */
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    height: 250px;
+}
+
+/* single card */
+.card {
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+    margin: 10px;
+    box-shadow: 0px 0px 8px gray;
+}
+
+/* circle with initials */
+.circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: royalblue;
+    color: white;
+    font-weight: bold;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card h4 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    margin: 3px;
+    font-size: 12px;
+}
